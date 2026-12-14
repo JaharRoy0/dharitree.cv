@@ -5,10 +5,29 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Dharitree</title>
   <style>
-    html, body, iframe { margin: 0; padding: 0; height: 100%; width: 100%; border: none; overflow: hidden; }
+    html, body {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+      background-color: #0e1117;
+    }
+    iframe {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: calc(100vh + 45px);
+      height: calc(100dvh + 45px);
+      border: none;
+    }
   </style>
 </head>
 <body>
-  <iframe src="https://dharitree-by-jahar.streamlit.app/?embed=true" allow="clipboard-read; clipboard-write"></iframe>
+  <iframe
+    src="https://dharitree-by-jahar.streamlit.app/?embed=true&embed_options=dark_theme"
+    allow="clipboard-read; clipboard-write"
+  ></iframe>
 </body>
 </html>
